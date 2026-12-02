@@ -289,9 +289,10 @@
       ).join("");
     }
 
-    const grid = $("#courses-grid");
-    if (grid) {
-      grid.innerHTML = VV_COURSES.map((c, i) => {
+    const renderCourseCards = (courses, gridId) => {
+      const grid = $("#" + gridId);
+      if (!grid) return;
+      grid.innerHTML = courses.map((c, i) => {
         const points = T("academy.courses." + c.key + ".points");
         const list = Array.isArray(points)
           ? '<ul class="course-points">' + points.map((pt) => "<li>" + esc(pt) + "</li>").join("") + "</ul>"
@@ -312,7 +313,10 @@
           "</article>" +
         "</div>";
       }).join("");
-    }
+    };
+
+    renderCourseCards(VV_COURSES.filter((c) => c.group !== "core"), "it-courses-grid");
+    renderCourseCards(VV_COURSES.filter((c) => c.group === "core"), "core-courses-grid");
 
     /* Populate the popup's course dropdown from the same list */
     const select = $("#c-course");

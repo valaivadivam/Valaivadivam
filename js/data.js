@@ -38,7 +38,9 @@ const VV_ICONS = {
   chat:     '<path d="M21 12a8.5 8.5 0 0 1-12.3 7.6L3.5 21l1.4-5.2A8.5 8.5 0 1 1 21 12z"/>',
   check:    '<path d="M4.5 12.5l5 5 10-11"/>',
   quote:    '<path d="M9.5 5.5C6.4 6.7 4.5 9.4 4.5 13v5.5h6.5V12H7.8c.1-2 1.1-3.4 2.9-4.1zM19.5 5.5c-3.1 1.2-5 3.9-5 7.5v5.5H21V12h-3.2c.1-2 1.1-3.4 2.9-4.1z"/>',
-  rocket:   '<path d="M12 2.5c3.4 2.8 5.2 6.4 5.2 10.2L14.7 16h-5.4l-2.5-3.3C6.8 8.9 8.6 5.3 12 2.5z"/><circle cx="12" cy="9.5" r="2"/><path d="M9.3 16l-2 4 3.4-1.2M14.7 16l2 4-3.4-1.2"/>'
+  rocket:   '<path d="M12 2.5c3.4 2.8 5.2 6.4 5.2 10.2L14.7 16h-5.4l-2.5-3.3C6.8 8.9 8.6 5.3 12 2.5z"/><circle cx="12" cy="9.5" r="2"/><path d="M9.3 16l-2 4 3.4-1.2M14.7 16l2 4-3.4-1.2"/>',
+  cpu: '<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4m6-4v4M9 18v4m6-4v4M2 9h4m-4 6h4m12-6h4m-4 6h4"/>',
+  chip: '<rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9zM9 1v4m6-4v4M9 19v4m6-4v4M1 9h4m-4 6h4m14-6h4m-4 6h4"/>' 
 };
 
 /* --------------------------------------------------------------------------
@@ -106,14 +108,16 @@ const VV_ACADEMY_BENEFITS = [
 /* Courses → academy.courses.<key>
    `value` is stored in the enquiry, in English, for the same reason. */
 const VV_COURSES = [
-  { key: "fsPython", icon: "code",     value: "Full Stack Python Development" },
-  { key: "fsWeb",    icon: "stack",    value: "Full Stack Web Development" },
-  { key: "frontend", icon: "monitor",  value: "Front-End Development" },
-  { key: "backend",  icon: "server",   value: "Back-End Development" },
-  { key: "mysql",    icon: "database", value: "MySQL & Database Management" },
-  { key: "uiux",     icon: "cursor",   value: "UI/UX Design" },
-  { key: "graphic",  icon: "pen",      value: "Graphic Design" },
-  { key: "digitalMarketing", icon: "target", value: "Digital Marketing" }
+  { key: "fsPython", icon: "code",     value: "Full Stack Python Development", group: "it" },
+  { key: "fsWeb",    icon: "stack",    value: "Full Stack Web Development", group: "it" },
+  { key: "frontend", icon: "monitor",  value: "Front-End Development", group: "it" },
+  { key: "backend",  icon: "server",   value: "Back-End Development", group: "it" },
+  { key: "mysql",    icon: "database", value: "MySQL & Database Management", group: "it" },
+  { key: "uiux",     icon: "cursor",   value: "UI/UX Design", group: "it" },
+  { key: "graphic",  icon: "pen",      value: "Graphic Design", group: "it" },
+  { key: "digitalMarketing", icon: "target", value: "Digital Marketing", group: "it" },
+  { key: "embedded", icon: "cpu", value: "Embedded Systems", group: "core" },
+  { key: "vlsi", icon: "chip", value: "VLSI Design", group: "core" }
 ];
 
 /* --------------------------------------------------------------------------

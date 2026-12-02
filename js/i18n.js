@@ -112,8 +112,8 @@ const VV_TRANSLATIONS = {
     academy: {
       eyebrow: "Academy",
       title: "VALAIVADIVAM ACADEMY",
-      subtitle: "100% Online IT Training",
-      support: "Practical IT training through live online classes.",
+      subtitle: "100% Online Technical Training",
+      support: "Practical training across IT & Core Engineering domains.",
       benefits: {
         live:    "Live Online Classes",
         project: "Real-World Project Training",
@@ -123,6 +123,8 @@ const VV_TRANSLATIONS = {
         skills:  "Industry-Oriented Skills"
       },
       coursesTitle: "Our Courses",
+      itCoursesTitle: "IT & Software Courses",
+      coreCoursesTitle: "Core Engineering Courses",
       courses: {
         fsPython: {
           title: "Full Stack Python Development",
@@ -163,6 +165,16 @@ const VV_TRANSLATIONS = {
           title: "Digital Marketing",
           text: "Learn the fundamentals of digital marketing, social media, content strategy, SEO and online promotion through practical training.",
           points: ["Social media marketing", "Content and campaign planning", "SEO fundamentals", "Analytics and reporting"]
+        },
+        embedded: {
+          title: "Embedded Systems",
+          text: "Learn to design and program embedded applications using microcontrollers.",
+          points: ["Embedded C Programming", "Microcontrollers", "Arduino & ESP32", "Sensors & Interfacing", "Embedded Projects"]
+        },
+        vlsi: {
+          title: "VLSI Design",
+          text: "Learn digital design and the fundamentals of semiconductor chip development.",
+          points: ["Digital Electronics", "Verilog HDL", "RTL Design", "Simulation & Verification", "FPGA Fundamentals"]
         }
       }
     },
@@ -386,8 +398,8 @@ const VV_TRANSLATIONS = {
     academy: {
       eyebrow: "அகாடமி",
       title: "வலைவடிவம் அகாடமி",
-      subtitle: "100% ஆன்லைன் IT பயிற்சி",
-      support: "நேரடி Online வகுப்புகள் மூலம் Practical IT Training.",
+      subtitle: "100% ஆன்லைன் தொழில்நுட்பப் பயிற்சி",
+      support: "IT மற்றும் Core Engineering துறைகளில் நேரடி நடைமுறைப் பயிற்சி.",
       benefits: {
         live:    "நேரடி ஆன்லைன் வகுப்புகள்",
         project: "நிஜ உலக Project பயிற்சி",
@@ -397,6 +409,8 @@ const VV_TRANSLATIONS = {
         skills:  "தொழில் சார்ந்த திறன்கள்"
       },
       coursesTitle: "எங்கள் பாடங்கள்",
+      itCoursesTitle: "IT & Software Courses",
+      coreCoursesTitle: "Core Engineering Courses",
       courses: {
         fsPython: {
           title: "Full Stack Python Development",
@@ -437,6 +451,16 @@ const VV_TRANSLATIONS = {
           title: "Digital Marketing",
           text: "Digital Marketing, Social Media, Content Strategy, SEO மற்றும் Online விளம்பரத்தின் அடிப்படைகளை நடைமுறை பயிற்சி மூலம் கற்றுக்கொள்ளுங்கள்.",
           points: ["Social Media Marketing", "Content மற்றும் Campaign திட்டமிடல்", "SEO அடிப்படைகள்", "Analytics மற்றும் அறிக்கை"]
+        },
+        embedded: {
+          title: "Embedded Systems",
+          text: "Microcontroller-களைப் பயன்படுத்தி Embedded applications வடிவமைத்து நிரலாக்கம் செய்யக் கற்றுக்கொள்ளுங்கள்.",
+          points: ["Embedded C Programming", "Microcontrollers", "Arduino & ESP32", "Sensors & Interfacing", "Embedded Projects"]
+        },
+        vlsi: {
+          title: "VLSI Design",
+          text: "Digital design மற்றும் semiconductor chip development அடிப்படைகளைக் கற்றுக்கொள்ளுங்கள்.",
+          points: ["Digital Electronics", "Verilog HDL", "RTL Design", "Simulation & Verification", "FPGA Fundamentals"]
         }
       }
     },
@@ -660,8 +684,8 @@ const VV_TRANSLATIONS = {
     academy: {
       eyebrow: "अकादमी",
       title: "वलैवडिवम अकादमी",
-      subtitle: "100% ऑनलाइन IT प्रशिक्षण",
-      support: "लाइव ऑनलाइन कक्षाओं के ज़रिए व्यावहारिक IT प्रशिक्षण.",
+      subtitle: "100% ऑनलाइन तकनीकी प्रशिक्षण",
+      support: "IT और Core Engineering क्षेत्रों में व्यावहारिक प्रशिक्षण.",
       benefits: {
         live:    "लाइव ऑनलाइन कक्षाएँ",
         project: "वास्तविक प्रोजेक्ट प्रशिक्षण",
@@ -671,6 +695,8 @@ const VV_TRANSLATIONS = {
         skills:  "इंडस्ट्री-उन्मुख कौशल"
       },
       coursesTitle: "हमारे कोर्स",
+      itCoursesTitle: "IT और Software Courses",
+      coreCoursesTitle: "Core Engineering Courses",
       courses: {
         fsPython: {
           title: "Full Stack Python Development",
@@ -711,6 +737,16 @@ const VV_TRANSLATIONS = {
           title: "Digital Marketing",
           text: "डिजिटल मार्केटिंग, सोशल मीडिया, कंटेंट रणनीति, SEO और ऑनलाइन प्रचार की बुनियादी बातें व्यावहारिक प्रशिक्षण से सीखें।",
           points: ["सोशल मीडिया मार्केटिंग", "कंटेंट और कैम्पेन योजना", "SEO की बुनियादी बातें", "Analytics और रिपोर्टिंग"]
+        },
+        embedded: {
+          title: "Embedded Systems",
+          text: "Microcontrollers का उपयोग करके Embedded applications डिज़ाइन और प्रोग्राम करना सीखें।",
+          points: ["Embedded C Programming", "Microcontrollers", "Arduino & ESP32", "Sensors & Interfacing", "Embedded Projects"]
+        },
+        vlsi: {
+          title: "VLSI Design",
+          text: "Digital design और semiconductor chip development की मूल बातें सीखें।",
+          points: ["Digital Electronics", "Verilog HDL", "RTL Design", "Simulation & Verification", "FPGA Fundamentals"]
         }
       }
     },
