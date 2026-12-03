@@ -171,6 +171,20 @@ const VV_TRANSLATIONS = {
           text: "Learn to design and program embedded applications using microcontrollers.",
           points: ["Embedded C Programming", "Microcontrollers", "Arduino & ESP32", "Sensors & Interfacing", "Embedded Projects"]
         },
+
+        pcb: {
+        title: "PCB Design",
+        text: "Learn to design professional printed circuit boards for electronic applications.",
+        points: [
+          "PCB Design Fundamentals",
+          "Schematic Design",
+          "Component Placement",
+          "PCB Routing & Layout",
+          "Gerber File Generation"
+        ]
+        },
+
+
         vlsi: {
           title: "VLSI Design",
           text: "Learn digital design and the fundamentals of semiconductor chip development.",
@@ -457,6 +471,19 @@ const VV_TRANSLATIONS = {
           text: "Microcontroller-களைப் பயன்படுத்தி Embedded applications வடிவமைத்து நிரலாக்கம் செய்யக் கற்றுக்கொள்ளுங்கள்.",
           points: ["Embedded C Programming", "Microcontrollers", "Arduino & ESP32", "Sensors & Interfacing", "Embedded Projects"]
         },
+
+        pcb: {
+        title: "PCB Design",
+        text: "மின்னணு சாதனங்களுக்கான Printed Circuit Board வடிவமைப்பை கற்றுக்கொள்ளுங்கள்.",
+        points: [
+          "PCB Design அடிப்படைகள்",
+          "Schematic Design",
+          "Component Placement",
+          "PCB Routing & Layout",
+          "Gerber File Generation"
+        ]
+        },
+
         vlsi: {
           title: "VLSI Design",
           text: "Digital design மற்றும் semiconductor chip development அடிப்படைகளைக் கற்றுக்கொள்ளுங்கள்.",
@@ -743,6 +770,19 @@ const VV_TRANSLATIONS = {
           text: "Microcontrollers का उपयोग करके Embedded applications डिज़ाइन और प्रोग्राम करना सीखें।",
           points: ["Embedded C Programming", "Microcontrollers", "Arduino & ESP32", "Sensors & Interfacing", "Embedded Projects"]
         },
+
+        pcb: {
+        title: "PCB Design",
+        text: "इलेक्ट्रॉनिक उपकरणों के लिए प्रोफेशनल प्रिंटेड सर्किट बोर्ड डिजाइन करना सीखें।",
+        points: [
+          "PCB Design Fundamentals",
+          "Schematic Design",
+          "Component Placement",
+          "PCB Routing & Layout",
+          "Gerber File Generation"
+        ]
+        },
+
         vlsi: {
           title: "VLSI Design",
           text: "Digital design और semiconductor chip development की मूल बातें सीखें।",

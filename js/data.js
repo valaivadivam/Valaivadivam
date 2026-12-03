@@ -117,6 +117,7 @@ const VV_COURSES = [
   { key: "graphic",  icon: "pen",      value: "Graphic Design", group: "it" },
   { key: "digitalMarketing", icon: "target", value: "Digital Marketing", group: "it" },
   { key: "embedded", icon: "cpu", value: "Embedded Systems", group: "core" },
+  {key: "pcb",value: "PCB Design", group: "core", icon: "cpu"},
   { key: "vlsi", icon: "chip", value: "VLSI Design", group: "core" }
 ];
 
